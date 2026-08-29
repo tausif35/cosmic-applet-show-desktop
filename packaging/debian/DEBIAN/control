@@ -1,0 +1,11 @@
+Package: cosmic-applet-show-desktop
+Version: 0.1.0
+Section: x11
+Priority: optional
+Architecture: amd64
+Maintainer: Tausif Ahmed <tausif35@users.noreply.github.com>
+Installed-Size: @INSTALLED_SIZE@
+Depends: cosmic-panel, libc6 (>= 2.39), libgcc-s1, libxkbcommon0
+Description: Show Desktop applet for the COSMIC panel
+ A small native COSMIC panel button that minimizes visible windows on active
+ workspaces and restores only the windows it previously minimized.

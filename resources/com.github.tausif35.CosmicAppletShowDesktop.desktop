@@ -1,0 +1,15 @@
+[Desktop Entry]
+Name=Show Desktop
+Comment=Hide open windows to reveal the desktop
+Type=Application
+Exec=cosmic-applet-show-desktop
+Terminal=false
+Categories=Utility;
+Keywords=COSMIC;Applet;Desktop;Windows;
+Icon=com.github.tausif35.CosmicAppletShowDesktop
+StartupNotify=true
+NoDisplay=true
+X-CosmicApplet=true
+X-HostWaylandDisplay=true
+X-CosmicHoverPopup=Auto
+X-OverflowPriority=10

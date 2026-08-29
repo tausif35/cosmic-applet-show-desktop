@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.github.tausif35.CosmicAppletShowDesktop</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Show Desktop</name>
+  <summary>Reveal the desktop from the COSMIC panel</summary>
+  <developer id="com.github.tausif35">
+    <name>Tausif Ahmed</name>
+  </developer>
+  <url type="homepage">https://github.com/tausif35/cosmic-applet-show-desktop</url>
+  <url type="bugtracker">https://github.com/tausif35/cosmic-applet-show-desktop/issues</url>
+  <description>
+    <p>
+      A small native COSMIC panel applet that minimizes visible windows on
+      active workspaces and restores only the windows it minimized.
+    </p>
+  </description>
+  <launchable type="desktop-id">com.github.tausif35.CosmicAppletShowDesktop.desktop</launchable>
+  <provides>
+    <id>com.system76.CosmicApplet</id>
+    <binary>cosmic-applet-show-desktop</binary>
+  </provides>
+  <supports>
+    <control>pointing</control>
+    <control>touch</control>
+  </supports>
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <content_rating type="oars-1.1" />
+</component>

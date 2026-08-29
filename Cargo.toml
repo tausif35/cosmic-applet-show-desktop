@@ -1,0 +1,29 @@
+[package]
+name = "cosmic-applet-show-desktop"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.93"
+license = "MIT"
+description = "A native Show Desktop panel applet for the COSMIC desktop"
+homepage = "https://github.com/tausif35/cosmic-applet-show-desktop"
+repository = "https://github.com/tausif35/cosmic-applet-show-desktop"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+tracing = "0.1.41"
+tracing-subscriber = { version = "0.3.20", features = ["env-filter"] }
+
+[dependencies.libcosmic]
+git = "https://github.com/pop-os/libcosmic.git"
+rev = "caec74c2559924443f12fc6faf97a5bcefe6271d"
+default-features = false
+features = [
+    "applet",
+    "applet-token",
+    "multi-window",
+    "tokio",
+    "wayland",
+    "winit",
+]
